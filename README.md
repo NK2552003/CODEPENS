@@ -11,9 +11,10 @@
 
 ## 📚 Table of Contents
 
+- [📚 Table of Contents](#-table-of-contents)
 - [Overview](#overview)
-- [Featured CodePens](#featured-codepens)
-- [License](#license)
+- [🌟 Featured CodePens](#-featured-codepens)
+- [📄 License](#-license)
 
 ---
 
@@ -43,6 +44,9 @@ Each folder is a standalone project, many of which are also available on my [Cod
 | <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/%20rlaqxvbr-the-bashful-full-MYgpywe-2025-06-19-08_57_52.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **lil' me (male version)** | Animated SVG character with transitions. | [CodePen](https://codepen.io/rlaqxvbr-the-bashful/pen/MYgpywe) |
 | <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/Screenshot 2025-06-19 at 9.48.48 AM.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **Portfolio Sample (Devanta Ebison)** | Clean, responsive portfolio footer with credits. | [CodePen](https://codepen.io/rlaqxvbr-the-bashful/pen/NPWEKOP) |
 | <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/%20rlaqxvbr-the-bashful-full-dPyayZq-2025-06-19-08_52_24.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **SVG Loader (Shiva)** | SVG-based animated loader. | [CodePen](https://codepen.io/rlaqxvbr-the-bashful/pen/dPyayZq) |
+| <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/111.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **Wildlife Gallery with Animations** | Animated gallery experience with smooth transitions and motion effects. | [CodePen](https://codepen.io/nk2552003/pen/KwMdVaM) |
+| <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/1.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **Projects Portfolio (Paper Theme with Grid Background)** | Portfolio layout using a paper-inspired style and grid background design. | [CodePen](https://codepen.io/nk2552003/pen/azZovJK) |
+| <div style="width:120px;height:80px;overflow:hidden;display:flex;align-items:center;justify-content:center;"><img src="https://raw.githubusercontent.com/NK2552003/CODEPENS/main/Images/12.png" style="height:100%;width:auto;object-fit:cover;" /></div> | **Electric Border Cards** | Interactive card UI featuring glowing electric-style animated borders. | [CodePen](https://codepen.io/nk2552003/pen/KwVjVKv) |
 
 ---
 
